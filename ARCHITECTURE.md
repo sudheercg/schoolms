@@ -2,7 +2,8 @@
 
 ## 1. Overview
 
-The School Management System (SchoolMS) is a **production-grade Spring Boot 3.2 REST API** that manages students, subjects, exams, marks, and performance analytics. It follows a strict layered architecture with clear separation of concerns at every tier.
+The School Management System (SchoolMS) is a **production-grade Spring Boot 3.2 REST API** that manages students, subjects, exams, marks, and performance analytics. 
+It follows a strict layered architecture with clear separation of concerns at every tier.
 
 ---
 
