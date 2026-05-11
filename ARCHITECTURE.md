@@ -7,9 +7,7 @@ It follows a strict layered architecture with clear separation of concerns at ev
 
 ---
 
-## 2. Technology Stack
-
-| Concern | Technology |
+## 2. Technology Stack1`| Concern | Technology |
 |---|---|
 | Language | Java 17 |
 | Framework | Spring Boot 3.2.x |
